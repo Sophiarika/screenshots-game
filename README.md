@@ -1,4 +1,5 @@
 # screenshots-game
+
 A simple website game to try to guess from which episode a Good Omens image come from.
 
 # sv
@@ -18,8 +19,9 @@ To recreate this project with the same configuration:
 
 ```sh
 # recreate this project
-npx sv@1.12.1 create --template minimal --types ts --add prettier enhanced-img tailwindcss="plugins:none" daisyui --install npm .
+npx sv@1.12.1 create --template minimal --types ts --add prettier enhanced-img tailwindcss="plugins:none" --install npm .
 ```
+Then install daisy UI.
 
 ## Adding features
 
@@ -56,8 +58,6 @@ npm run build
 
 You can preview the production build with `npm run preview`.
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
-
-enhanced-img:                                 │
-│      - Imported images now use `<enhanced:img>`  │
-│      - Docs: https://svelte.dev/docs/kit/images 
+enhanced-img: │
+│ - Imported images now use `<enhanced:img>` │
+│ - Docs: https://svelte.dev/docs/kit/images
